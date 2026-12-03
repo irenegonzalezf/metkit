@@ -176,8 +176,8 @@ inline std::size_t matchPL(const long param, const long level) {
     using metkit::mars2grib::util::param_matcher::range;
 
     if (matchAny(param, 1, 2, 10, 60, 75, 76, range(129, 135), 138, 152, range(155, 157), 203, range(246, 248), 235100,
-                 range(235129, 235133), 235135, 235138, 235152, 235155, 235157, 235203, 235246, 260290, 263107,
-                 range(400000, 499999))) {
+                 range(235129, 235133), 235135, 235138, 235152, 235155, 235157, 235203, range(235246, 235248),
+                 260290, 263107, range(400000, 499999))) {
         if (level >= 100) {
             return static_cast<std::size_t>(LevelType::IsobaricInHpa);
         }
